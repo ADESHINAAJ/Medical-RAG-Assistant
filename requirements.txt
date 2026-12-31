@@ -1,0 +1,14 @@
+# Library list from the notebook. Only llama-cpp-python was pinned in the original run.
+llama-cpp-python==0.1.85
+huggingface_hub
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+pymupdf
+tiktoken
+pandas
+numpy
+diskcache
+jupyter
